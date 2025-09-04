@@ -9,7 +9,7 @@ export default function Contact() {
         <label>Message<textarea name="message" rows="4" required></textarea></label>
         <button type="submit" className="btn">Send</button>
       </form>
-      <p className="disclaimer">Note: this demo uses a mailto form. For production, replace with a proper server/API or Vercel Functions.</p>
+      <p className="disclaimer">Note: this demo uses a mailto form. For production, replace with a server/API or Vercel Function.</p>
     </section>
   )
 }

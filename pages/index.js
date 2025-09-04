@@ -1,28 +1,27 @@
-import HeroSlider from '../components/HeroSlider'
+import Hero from '../components/Hero'
+import Reviews from '../components/Reviews'
 import Link from 'next/link'
 
 export default function Home() {
   return (
     <>
-      <HeroSlider />
-      <section className="intro">
-        <div className="card">
-          <h2>About Our Events</h2>
-          <p>Elegant, discreet gatherings in premium venues across major cities. Safety and privacy are our top priority.</p>
-          <Link href="/about"><a className="link-btn">Learn more</a></Link>
-        </div>
-        <div className="grid">
-          <div className="service-card">
-            <h3>Couples Events</h3>
-            <p>Curated evenings in 5-star suites with music and hosts.</p>
+      <Hero />
+      <section className="why">
+        <div className="why-grid">
+          <div className="why-card">
+            <img src="/icons/lock.svg" alt="privacy" className="why-icon" />
+            <h3>Privacy First</h3>
+            <p>Strict privacy rules and no recordings. Your comfort matters.</p>
           </div>
-          <div className="service-card">
-            <h3>Private Rooms</h3>
-            <p>Intimate private rooms with strict privacy rules.</p>
+          <div className="why-card">
+            <img src="/icons/star.svg" alt="quality" className="why-icon" />
+            <h3>Premium Venues</h3>
+            <p>We host events in carefully selected premium locations.</p>
           </div>
-          <div className="service-card">
-            <h3>Workshops</h3>
-            <p>Alternative lifestyle education and community meetups.</p>
+          <div className="why-card">
+            <img src="/icons/handshake.svg" alt="respect" className="why-icon" />
+            <h3>Respect & Consent</h3>
+            <p>Hosts ensure a respectful, informed environment for all attendees.</p>
           </div>
         </div>
       </section>
@@ -40,6 +39,15 @@ export default function Home() {
             <p>Oct 3, 2025 • 5:00 PM — 11:00 PM</p>
             <a className="small-btn" href="/events">RSVP</a>
           </div>
+        </div>
+      </section>
+
+      <Reviews />
+
+      <section className="cta-banner">
+        <div className="cta-inner">
+          <h3>Ready to join an elegant evening?</h3>
+          <a className="btn" href="/contact">Request Invite</a>
         </div>
       </section>
     </>
